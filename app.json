@@ -64,6 +64,14 @@
         }
       ]
     ],
-    "owner": "wafers"
+    "owner": "wafers",
+    "extra": {
+      "eas": {
+        "projectId": "6eecf1ba-5f0c-48c0-93f6-6be2fc8726eb"
+      }
+    },
+    "updates": {
+      "url": "https://u.expo.dev/6eecf1ba-5f0c-48c0-93f6-6be2fc8726eb"
+    }
   }
 }
