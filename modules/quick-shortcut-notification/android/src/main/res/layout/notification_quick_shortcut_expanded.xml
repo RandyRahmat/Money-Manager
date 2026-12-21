@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+  android:layout_width="match_parent"
+  android:layout_height="wrap_content"
+  android:orientation="vertical"
+  android:paddingTop="2dp"
+  android:paddingBottom="2dp">
+
+  <TextView
+    android:id="@+id/txt_expense_title_expanded"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:singleLine="true"
+    android:ellipsize="end"
+    android:textColor="@color/quick_notif_title"
+    android:textSize="14sp"
+    android:textStyle="bold" />
+
+  <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="8dp"
+    android:orientation="horizontal"
+    android:gravity="start">
+
+    <RelativeLayout
+      android:id="@+id/btn_add_container_expanded"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:clickable="true"
+      android:focusable="true">
+
+      <ImageView
+        android:id="@+id/btn_add_bg_expanded"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_alignStart="@id/btn_add_transaction_expanded"
+        android:layout_alignEnd="@id/btn_add_transaction_expanded"
+        android:layout_alignTop="@id/btn_add_transaction_expanded"
+        android:layout_alignBottom="@id/btn_add_transaction_expanded"
+        android:scaleType="fitXY"
+        android:src="@drawable/bg_shortcut_button"
+        android:contentDescription="@null" />
+
+      <TextView
+        android:id="@+id/btn_add_transaction_expanded"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingStart="14dp"
+        android:paddingEnd="14dp"
+        android:paddingTop="7dp"
+        android:paddingBottom="7dp"
+        android:text="+ Tambah Transaksi"
+        android:textColor="#FFFFFF"
+        android:textSize="12sp"
+        android:textStyle="bold" />
+    </RelativeLayout>
+  </LinearLayout>
+</LinearLayout>
